@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rebel Her</title>
+  <link rel="icon" href="images/favicon.ico" />
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+
+  <nav>
+    <ul class="navbar">
+      <div class="nav-left">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="about.html#idea-section">Contact Us</a></li>
+      </div>
+
+      <div class="nav-right">
+        <a href="#" class="signin-btn" id="signin-toggle">Sign In</a>
+        <img src="images/favicon.ico" alt="Rebel Her Logo" class="nav-logo" />
+      </div>
+    </ul>
+  </nav>
+
+  <div class="signin-box" id="signinBox">
+    <form id="signinForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Your name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com" required />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="********" required />
+
+      <button type="submit">Sign In</button>
+    </form>
+  </div>
+
+  <div class="welcome-message" id="welcomeMsg"></div>
+
+  <section class="content">
+    <h1>Rebel Her</h1>
+    <h2>A digital museum of Egyptian<br>women who refused limits</h2>
+
+    <div class="button">
+      <a href="gallery.html">
+        <button type="button">Gallery</button>
+      </a>
+    </div>
+  </section>
+
+  <img src="images/left.jpg" alt="Right side decoration" class="right-img" />
+
+  <script src="home.js"></script>
+</body>
+</html>

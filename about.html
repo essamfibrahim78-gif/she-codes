@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rebel Her – About</title>
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+  <nav>
+    <ul class="navbar">
+      <div class="nav-left">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="about.html#idea-section">Contact Us</a></li>
+      </div>
+      <div class="nav-right">
+        <a href="#" class="signin-btn" id="signin-toggle">Sign In</a>
+        <img src="images/favicon.ico" alt="Rebel Her Logo" class="nav-logo" />
+      </div>
+    </ul>
+  </nav>
+
+  <div class="signin-box" id="signinBox">
+    <form id="signinForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Your name" required />
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com" required />
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="********" required />
+      <button type="submit">Sign In</button>
+    </form>
+  </div>
+
+  <div class="welcome-message" id="welcomeMsg"></div>
+
+  <header class="about-header">
+    <h1 class="shimmer-text">About Rebel Her</h1>
+    <p>
+      Empowering Egyptian women to embrace their strength by sharing inspiring stories of women who came before them.
+    </p>
+  </header>
+
+  <section class="mission-vision reveal">
+    <div class="mission info-box">
+      <h2>Our Mission</h2>
+      <p>
+        To celebrate the achievements of Egyptian women, empower their voices, and create opportunities by inspiring them to chase their goals and helping them achieve them.
+      </p>
+    </div>
+    <div class="vision info-box">
+      <h2>Our Vision</h2>
+      <p>
+        A world where Egyptian women confidently shape the future of technology.
+      </p>
+    </div>
+  </section>
+
+  <section class="our-story reveal">
+    <h2 class="shimmer-text">Our Story</h2>
+    <p>
+      Rebel Her started in 2024 as part of the Code Like a Girl initiative. Within one year, we trained over 200 young women in coding, digital skills, and leadership. Our programs combine practical learning with mentorship to prepare participants for careers in tech and innovation.
+    </p>
+  </section>
+
+  <section class="fun-facts reveal">
+    <h2 class="shimmer-text">Fun Facts</h2>
+    <ul class="facts-list">
+      <li>💡 Over 200 women trained in 1 year</li>
+      <li>🚀 15 projects launched by participants</li>
+      <li>🎨 Creativity & tech combined in every workshop</li>
+    </ul>
+    <div class="floating-icons">💡🚀🎨✨</div>
+  </section>
+
+  <section class="idea-section reveal" id="idea-section">
+    <p>Have an idea or a project? We’d love to help you bring it to life!</p>
+    <button class="idea-btn" onclick="document.getElementById('idea-form').style.display='flex'">Share Your Idea</button>
+  </section>
+
+  <div id="idea-form" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="document.getElementById('idea-form').style.display='none'">&times;</span>
+      <h2>contact us</h2>
+      <form id="ideaForm">
+        <label for="ideaName">Your Name:</label>
+        <input type="text" id="ideaName" name="name" required>
+        <label for="ideaEmail">Your Email:</label>
+        <input type="email" id="ideaEmail" name="email" required>
+        <label for="idea">Your Idea / Project:</label>
+        <textarea id="idea" name="idea" rows="4" required></textarea>
+        <button type="submit" class="submit-btn">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <section class="team reveal">
+    <h2 class="shimmer-text">Rebel her heros</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <img src="images/smart1.jpg" alt="woman 1">
+        <h3>Mayar sherif</h3>
+        <p>Our first tech manager at <br> age 21</p>
+        <span class="quote">"Believe and achieve"</span>
+      </div>
+      <div class="team-card">
+        <img src="images/smart2.jpg" alt="Woman 2">
+        <h3>jana mohamed</h3>
+        <p>launched a speakup campaign at <br> the age of 19<a href="https://shespeaksconference.com/" target="_blank" rel="noopener noreferrer">she speaks</a></p>
+        <span class="quote">"Every voice counts."</span>
+      </div>
+      <div class="team-card">
+        <img src="images/smart3.jpg" alt="woman 3">
+        <h3>alma badr</h3>
+        <p>3 awards winning<br>gymnast</p>
+        <span class="quote">"trust the process."</span>
+      </div>
+    </div>
+  </section>
+  
+<section class="social-buttons">
+  <h3>Follow Us</h3>
+  <div class="social-icons">
+    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-btn facebook">F</a>
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-btn instagram">I</a>
+    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-btn linkedin">L</a>
+  </div>
+</section>
+
+  <script src="about.js"></script>
+  <script src="confetti.js"></script>
+</body>
+</html>
+
+
